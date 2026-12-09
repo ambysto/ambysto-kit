@@ -1,0 +1,10 @@
+{
+ "commands": [
+  "python3 -I scripts/check-key-sets.py",
+  "bash scripts/check-key-sets-fixtures.sh",
+  "python3 -I scripts/check-vectors.py",
+  "bash scripts/windows-choke-points.sh",
+  "bash scripts/windows-choke-points-fixtures.sh"
+ ],
+ "timeout_minutes": 10
+}
